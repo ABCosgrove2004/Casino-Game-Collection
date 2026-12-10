@@ -1,7 +1,7 @@
-Alex Cosgrove
+Alex B. Cosgrove
 UAF Fall 2026 CS 301 Project
 
-This repository contains the files for a casino game collection written in NASM assembly. The game collection currently holds five games, four of which are standard casino games: blackjack, horse racing, roulette, slots. The final game is non-standard for casino and is the higher or lower card game.
+This repository contains the files for a casino game collection written in NASM assembly. The game collection currently holds five games, four of which are standard casino games: blackjack, horse racing, roulette, slots. The final game is non-standard for casino and is the higher or lower card game. The executable file will run the game, but if you choose to compile the files for yourself, you will need a linker.
 
 When you launch the game, you will be greeted with a main menu. Here it will show you all the options that the game has, as well as displaying your current balance and any outstanding debt that you may accumulate. When you first begin, your balance will be set to $10000. When wagering in all the games, it is required that you choose a multiple of $10 within the range each game provides. Thus you need at least $10 dollars in your balance to start a game. If you run out of money, see option 6 from the main menu.  After each of the main games are run, they will ask you if you wish to replay them. The options on the main menu are as follows:
 
@@ -10,7 +10,7 @@ When you launch the game, you will be greeted with a main menu. Here it will sho
     Runs a standard game of blackjack. Your objective is to get your total card value in the hand as close to 21 as possible without going over. Aces are treated as having the value of 11 when it will not bust, and 1 in other cases. Face cards have a value of 10, while the rest of the cards have the value shown on them. 
     
     When you begin, you will be asked for a wager before starting.
-    If you have a pair, you will be prompeted to split if you have enough money to place the same value bet on a second hand, which will then let you play two hands in the same run. There is no option to double down in this implementation. Once your hand is dealt, it will give you the option to hit (take a card) or stand (stick with current hand). The dealer, who at the beginning has only one visible card, will play once the player chooses to stand. The dealer must stand if their hand has a value of 17 or higher. 
+    If you have a pair, you will be prompted to split if you have enough money to place the same value bet on a second hand, which will then let you play two hands in the same run. There is no option to double down in this implementation. Once your hand is dealt, it will give you the option to hit (take a card) or stand (stick with current hand). The dealer, who at the beginning has only one visible card, will play once the player chooses to stand. The dealer must stand if their hand has a value of 17 or higher. 
 
     Payouts: 
         - Standard win will 2x the bet you put in.
